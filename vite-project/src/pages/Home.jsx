@@ -1,3 +1,7 @@
 export default function Home() {
-  return <h1 className="text-4xl font-bold text-center mt-10">Home Page</h1>;
+  return (
+  <main className="main-h-screen bg-indigo-500 flex justify-center items-center">
+    <div className="text-6xl font-bold">Home</div>
+  </main>
+  );
 }

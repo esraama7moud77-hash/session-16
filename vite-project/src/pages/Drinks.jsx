@@ -1,3 +1,7 @@
 export default function Drinks() {
-  return <h1 className="text-4xl font-bold text-center mt-10">Drinks Page</h1>;
+  return (
+  <main className="main-h-screen bg-emeraled-500 flex justify-center items-center">
+    <div className="text-6xl font-bold">Drinks</div>
+  </main>
+  );
 }

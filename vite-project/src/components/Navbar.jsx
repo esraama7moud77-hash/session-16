@@ -10,34 +10,22 @@ const Navbar = () => {
 
         <ul className="flex gap-5">
           <li>
-            <Link
-              className="text-xl font-bold hover:text-red-500 transition"
-              to="/"
-            >
+            <Link className="text-xl font-bold hover:text-red-500 transition" to="/">
               Home
             </Link>
           </li>
           <li>
-            <Link
-              className="text-xl font-bold hover:text-red-500 transition"
-              to="/food"
-            >
+            <Link className="text-xl font-bold hover:text-red-500 transition" to="/food">
               Food
             </Link>
           </li>
           <li>
-            <Link
-              className="text-xl font-bold hover:text-red-500 transition"
-              to="/drinks"
-            >
+            <Link className="text-xl font-bold hover:text-red-500 transition" to="/drinks">
               Drinks
             </Link>
           </li>
           <li>
-            <Link
-              className="text-xl font-bold hover:text-red-500 transition"
-              to="/login"
-            >
+            <Link className="text-xl font-bold hover:text-red-500 transition" to="/login">
               Login
             </Link>
           </li>
